@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="netdoctor-ir: why is pip, npm, docker or go failing in Iran?" width="100%">
+<a href="https://mrzroot.github.io/netdoctor-ir/"><picture><source media="(prefers-color-scheme: dark)" srcset=".github/assets/mrz-banner-dark.svg"><img src=".github/assets/mrz-banner-light.svg" alt="netdoctor-ir: why is pip, npm, docker or go failing in Iran?" width="100%"></picture></a>
 
 # netdoctor-ir
 
